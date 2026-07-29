@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "api/brand.js": {
+      "maxDuration": 60
+    },
+    "api/brand-awareness.js": {
+      "maxDuration": 60
+    },
+    "api/leads.js": {
+      "maxDuration": 30
+    }
+  }
+}
